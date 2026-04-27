@@ -119,9 +119,9 @@ ArgoCD will self-manage all child applications from that point forward.
 
 | Environment | Auto-sync | Self-heal | Prune |
 |-------------|-----------|-----------|-------|
-| dev         | ✅        | ✅        | ✅    |
-| staging     | ✅        | ✅        | ✅    |
-| prod        | ❌        | ❌        | ✅    |
+| dev         | ✅        | ✅        | ✅     |
+| staging     | ✅        | ✅        | ✅     |
+| prod        | ❌        | ❌        | ✅     |
 
 Prod requires a human to approve sync in the ArgoCD UI after the PR is merged.
 
@@ -152,10 +152,10 @@ The `ClusterImagePolicy` in `policies/sigstore-image-policy.yaml` enforces this 
 
 These secrets live in the **app repo** (`sigstore-app`), not here:
 
-| Secret              | Purpose                                      |
-|---------------------|----------------------------------------------|
-| `DOCKERHUB_USERNAME` | Push images to Docker Hub                   |
-| `DOCKERHUB_TOKEN`   | Docker Hub access token                      |
-| `GITOPS_PAT`        | GitHub PAT with write access to this repo    |
+| Secret               | Purpose                                      |
+|----------------------|----------------------------------------------|
+| `DOCKERHUB_USERNAME` | Push images to Docker Hub                    |
+| `DOCKERHUB_TOKEN`    | Docker Hub access token                      |
+| `GITOPS_PAT`         | GitHub PAT with write access to this repo    |
 
 ---
