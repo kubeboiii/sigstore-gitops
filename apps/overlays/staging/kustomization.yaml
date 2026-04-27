@@ -2,8 +2,8 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 
 resources:
-  - ../../base
-  - namespace.yaml
+- ../../base
+- namespace.yaml
 
 replicas:
 - count: 1
@@ -11,6 +11,6 @@ replicas:
 images:
 - name: himanshubtc/sigstore-app
   newName: docker.io/himanshubtc/sigstore-app
-  newTag: v0.0.2
+  newTag: v1.0.0
 
 namespace: sigstore-app-staging
