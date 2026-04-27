@@ -5,9 +5,6 @@ resources:
 - ../../base
 - namespace.yaml
 
-replicas:
-- count: 1
-  name: sigstore-app
 images:
 - name: himanshubtc/sigstore-app
   newName: docker.io/himanshubtc/sigstore-app
